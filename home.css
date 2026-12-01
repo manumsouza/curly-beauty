@@ -1,0 +1,88 @@
+/* HOME - hero e "Nossa Essência" */
+
+.hero { background: linear-gradient(160deg, #faf1e6, var(--bege)); overflow: hidden; }
+
+.hero-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 90px 24px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+    align-items: center;
+}
+
+.hero h2 {
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(2.6rem, 6vw, 4.2rem);
+    line-height: 1.05;
+}
+
+.divisor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    color: var(--terracota);
+    max-width: 220px;
+}
+
+.divisor::before,
+.divisor::after { content: ""; flex: 1; height: 1px; background: currentColor; }
+
+.hero p { max-width: 46ch; margin-bottom: 28px; }
+
+.hero-arte { display: flex; justify-content: center; }
+.hero-arte svg { width: 100%; max-width: 380px; height: auto; }
+
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+
+.card {
+    background: var(--rosa-card);
+    border-radius: 22px;
+    padding: 56px 28px 32px;
+    text-align: center;
+    position: relative;
+}
+
+.card-icone {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--rosa-icone);
+    border: 2px solid #c99485;
+    display: grid;
+    place-items: center;
+}
+
+.card-icone svg {
+    width: 26px;
+    height: 26px;
+    stroke: var(--marrom);
+    fill: none;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.card h3 { font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.7rem; margin-bottom: 10px; }
+.card p { max-width: 34ch; margin: 0 auto; }
+
+.valores { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.valores li { background: var(--rosa-claro); border-radius: 999px; padding: 5px 15px; font-size: .95rem; font-weight: 600; }
+
+.vitrine { background: #fff7f2; }
+.vitrine .link-todos { text-align: center; margin-top: 36px; }
+
+@media (max-width: 860px) {
+    .hero-inner { grid-template-columns: 1fr; padding: 64px 24px; }
+    .hero-arte { order: -1; }
+    .hero-arte svg { max-width: 220px; }
+    .cards { grid-template-columns: 1fr; gap: 48px; }
+}

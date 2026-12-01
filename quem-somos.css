@@ -1,0 +1,181 @@
+
+/* ==========================
+   QUEM SOMOS
+========================== */
+
+.equipe-secao {
+    width: 100%;
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.equipe-secao h2 {
+    margin: 0 0 6px;
+    font-size: 1.8rem;
+    color: #4a1c14;
+}
+
+.equipe-sub {
+    margin: 0 0 24px;
+    font-size: 0.95rem;
+    color: #4a1c14;
+}
+
+/* IMAGEM DA EQUIPE */
+
+.equipe {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.equipe img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(90, 31, 24, 0.25);
+}
+
+/* NOMES DA EQUIPE */
+
+.equipe-nomes {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 18px;
+    text-align: center;
+}
+
+.integrante {
+    min-width: 0;
+    color: #5a1f18;
+}
+
+.integrante h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.integrante p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #4a1c14;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================
+   TABLETS
+========================== */
+
+@media (max-width: 900px) {
+
+    .equipe-secao {
+        padding: 30px 4%;
+    }
+
+    .equipe-nomes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+    }
+
+    .integrante h3 {
+        font-size: 1.3rem;
+    }
+
+    .integrante p {
+        font-size: 1rem;
+    }
+
+}
+
+
+/* ==========================
+   CELULARES
+========================== */
+
+@media (max-width: 600px) {
+
+    .equipe-secao {
+        padding: 25px 5%;
+    }
+
+    .equipe-secao h2 {
+        font-size: 1.5rem;
+    }
+
+    .equipe-sub {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+    .equipe img {
+        border-radius: 12px;
+    }
+
+    .equipe-nomes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 10px;
+        margin-top: 18px;
+    }
+
+    .integrante h3 {
+        font-size: 1.15rem;
+        margin-bottom: 5px;
+    }
+
+    .integrante p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+}
+
+
+/* ==========================
+   CELULARES PEQUENOS
+========================== */
+
+@media (max-width: 360px) {
+
+    .equipe-secao {
+        padding: 20px 4%;
+    }
+
+    .equipe-nomes {
+        gap: 18px 8px;
+    }
+
+    .integrante h3 {
+        font-size: 1rem;
+    }
+
+    .integrante p {
+        font-size: 0.82rem;
+    }
+
+}
+
+
+/* ==========================
+   SOBRE A MARCA
+========================== */
+
+.sobre { max-width: 1000px; margin: 0 auto; padding: 10px 5% 60px; }
+
+.sobre-bloco { margin: 40px 0; text-align: center; }
+.sobre-bloco h2 { font-family: var(--fonte-titulo); font-size: 2.2rem; font-weight: 500; margin-bottom: 12px; }
+.sobre-bloco p { max-width: 70ch; margin: 0 auto 12px; }
+
+.sobre-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.sobre-card { background: var(--rosa-card); border-radius: 18px; padding: 26px; text-align: center; }
+.sobre-card h3 { font-family: var(--fonte-titulo); font-size: 1.6rem; margin-bottom: 8px; }
+
+.sobre-lista { max-width: 640px; margin: 0 auto; text-align: left; display: grid; gap: 12px; }
+.sobre-lista li { background: #fff; border-radius: 14px; padding: 14px 18px; box-shadow: 0 3px 12px rgba(74, 26, 16, .07); }
+
+.sobre-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+
+@media (max-width: 760px) { .sobre-cards { grid-template-columns: 1fr; } }

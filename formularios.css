@@ -1,0 +1,53 @@
+/* FORMULÁRIOS - contato, login e carrinho */
+
+.formulario {
+    background: #f9e9e4;
+    padding: 28px 30px;
+    border-radius: 18px;
+}
+
+.formulario h2 { font-family: var(--fonte-titulo); font-size: 2.2rem; margin-bottom: 6px; }
+.formulario p { margin-bottom: 16px; }
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 13px;
+    border: 1px solid #dfc8c0;
+    border-radius: 8px;
+    background: #fff8f5;
+    font: inherit;
+    font-size: .95rem;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus { border-color: var(--terracota); outline: none; }
+
+.formulario textarea { height: 110px; resize: vertical; }
+
+.formulario button[type="submit"],
+.formulario .btn-largo {
+    width: 100%;
+    padding: 15px;
+    background: var(--vinho);
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.formulario button[type="submit"]:hover,
+.formulario .btn-largo:hover { background: var(--marrom); }
+
+.formulario .seguranca { display: block; text-align: center; margin-top: 16px; color: #79645f; }
+
+.pagina-simples { max-width: 480px; margin: 56px auto; padding: 0 20px; }
+.pagina-simples.larga { max-width: 650px; }
+.pagina-simples .voltar { display: inline-block; margin-top: 18px; text-decoration: underline; }
+
+.carrinho-vazio { padding: 18px 0; }
+.carrinho-total { font-family: var(--fonte-titulo); font-size: 1.8rem; margin: 14px 0 18px; }

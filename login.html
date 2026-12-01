@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curly Beauty | Minha conta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/formularios.css">
+</head>
+<body>
+
+<header class="topo">
+    <div class="cabecalho">
+        <a href="index.html" class="logo" aria-label="Curly Beauty - início">
+            <span class="logo-nome">Curly</span>
+            <span>BEAUTY</span>
+            <small>SUA CURVATURA, SUA BELEZA, SUA ESSÊNCIA ♡</small>
+        </a>
+        <nav class="menu" aria-label="Menu principal">
+            <a class="link" href="index.html">Início</a>
+            <a class="link" href="index.html#essencia">Essência</a>
+            <a class="link" href="produtos.html">Produtos</a>
+            <a class="link" href="contato.html">Contato</a>
+            <a class="link" href="quem-somos.html">Quem Somos</a>
+        </nav>
+        <div class="icones">
+            <button type="button" onclick="abrirPesquisa()" aria-label="Pesquisar">&#128270;&#xFE0E;</button>
+            <a href="login.html" aria-label="Minha conta">&#128100;&#xFE0E;</a>
+            <a href="carrinho.html" class="botao-comprar">&#9825; CARRINHO</a>
+        </div>
+    </div>
+    <div class="pesquisa" id="barraPesquisa">
+        <form action="produtos.html" method="GET">
+            <input type="search" name="busca" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos">
+            <button type="submit">Pesquisar</button>
+        </form>
+    </div>
+</header>
+
+<main class="pagina-simples">
+    <section class="formulario">
+        <h2>Minha conta</h2>
+        <p>Entre na sua conta Curly Beauty.</p>
+
+        <form onsubmit="event.preventDefault(); alert('Login demonstrativo!');">
+            <input type="email" placeholder="Seu e-mail" aria-label="E-mail" required>
+            <input type="password" placeholder="Sua senha" aria-label="Senha" required>
+            <button type="submit">ENTRAR</button>
+        </form>
+
+        <p style="text-align:center; margin-top:20px;">Ainda não tem conta? Cadastre-se em breve!</p>
+        <a class="voltar" href="index.html">Voltar para o início</a>
+    </section>
+</main>
+
+<footer class="rodape">
+    <div class="rodape-conteudo">
+        <div class="rodape-logo">
+            <span class="logo-nome">Curly</span>
+            <span>BEAUTY</span>
+            <small>&#9825;</small>
+        </div>
+        <div class="rodape-frase">
+            <p>Sua curvatura, sua beleza,<br>sua essência.</p>
+            <span>&#9825;</span>
+        </div>
+        <div class="rodape-redes">
+            <a href="#" aria-label="Instagram">&#9678;</a>
+            <a href="#" aria-label="TikTok">&#9834;</a>
+            <a href="https://wa.me/5511933908995" aria-label="WhatsApp">&#9742;</a>
+        </div>
+        <div class="rodape-separador"></div>
+        <div class="rodape-mensagem">
+            <span>&#9825;</span>
+            <p>Cabelo cacheado<br>também é poder!</p>
+        </div>
+    </div>
+    <p class="rodape-copy">© 2026 Curly Beauty. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

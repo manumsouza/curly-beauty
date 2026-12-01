@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curly Beauty | Contato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/contato.css">
+    <link rel="stylesheet" href="./css/formularios.css">
+</head>
+<body>
+
+<header class="topo">
+    <div class="cabecalho">
+        <a href="index.html" class="logo" aria-label="Curly Beauty - início">
+            <span class="logo-nome">Curly</span>
+            <span>BEAUTY</span>
+            <small>SUA CURVATURA, SUA BELEZA, SUA ESSÊNCIA ♡</small>
+        </a>
+        <nav class="menu" aria-label="Menu principal">
+            <a class="link" href="index.html">Início</a>
+            <a class="link" href="index.html#essencia">Essência</a>
+            <a class="link" href="produtos.html">Produtos</a>
+            <a class="link ativo" aria-current="page" href="contato.html">Contato</a>
+            <a class="link" href="quem-somos.html">Quem Somos</a>
+        </nav>
+        <div class="icones">
+            <button type="button" onclick="abrirPesquisa()" aria-label="Pesquisar">&#128270;&#xFE0E;</button>
+            <a href="login.html" aria-label="Minha conta">&#128100;&#xFE0E;</a>
+            <a href="carrinho.html" class="botao-comprar">&#9825; CARRINHO</a>
+        </div>
+    </div>
+    <div class="pesquisa" id="barraPesquisa">
+        <form action="produtos.html" method="GET">
+            <input type="search" name="busca" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos">
+            <button type="submit">Pesquisar</button>
+        </form>
+    </div>
+</header>
+
+<main>
+    <section class="banner-contato">
+        <h2>Contato</h2>
+        <h3>ESTAMOS SEMPRE AQUI PARA TE ATENDER</h3>
+        <p>Tem alguma dúvida, sugestão ou precisa de ajuda?<br>Fale com a gente! Será um prazer te atender.</p>
+    </section>
+
+    <div class="contato">
+        <section class="informacoes">
+            <h2>Fale conosco</h2>
+            <p class="descricao">Você pode entrar em contato pelos nossos canais oficiais. Estamos prontos para te ajudar!</p>
+
+            <div class="item">
+                <div class="item-icone" aria-hidden="true">&#9743;</div>
+                <div>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/5511933908995">(11) 93390-8995</a></p>
+                    <small>Segunda a Sexta • 08h às 18h</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-icone" aria-hidden="true">&#9993;</div>
+                <div>
+                    <h3>E-mail</h3>
+                    <p>contato@curlybeauty.com.br</p>
+                    <small>Respondemos em até 24h</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-icone" aria-hidden="true">&#128197;&#xFE0E;</div>
+                <div>
+                    <h3>Atendimento</h3>
+                    <p>Segunda a Quinta • 11h às 17:30h</p>
+                    <small>(não atendemos aos feriados)</small>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-icone" aria-hidden="true">&#127760;&#xFE0E;</div>
+                <div>
+                    <h3>Redes sociais</h3>
+                    <p>@curlybeauty_7</p>
+                    <small>Acompanhe nossas novidades!</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="formulario">
+            <h2>Envie sua mensagem</h2>
+            <p>Preencha o formulário abaixo e retornaremos o mais breve possível.</p>
+
+            <form onsubmit="event.preventDefault(); alert('Mensagem enviada! (formulário demonstrativo)'); this.reset();">
+                <div class="campos">
+                    <input type="text" placeholder="Nome completo *" aria-label="Nome completo" required>
+                    <input type="email" placeholder="E-mail *" aria-label="E-mail" required>
+                </div>
+                <select aria-label="Assunto" required>
+                    <option value="">Assunto *</option>
+                    <option>Dúvidas sobre produtos</option>
+                    <option>Pedidos</option>
+                    <option>Reclamações</option>
+                    <option>Sugestões</option>
+                    <option>Outros</option>
+                </select>
+                <textarea placeholder="Sua mensagem *" aria-label="Sua mensagem" required></textarea>
+                <button type="submit">ENVIAR MENSAGEM</button>
+                <small class="seguranca">&#128274;&#xFE0E; Seus dados estão seguros conosco.</small>
+            </form>
+        </section>
+    </div>
+</main>
+
+<footer class="rodape">
+    <div class="rodape-conteudo">
+        <div class="rodape-logo">
+            <span class="logo-nome">Curly</span>
+            <span>BEAUTY</span>
+            <small>&#9825;</small>
+        </div>
+        <div class="rodape-frase">
+            <p>Sua curvatura, sua beleza,<br>sua essência.</p>
+            <span>&#9825;</span>
+        </div>
+        <div class="rodape-redes">
+            <a href="#" aria-label="Instagram">&#9678;</a>
+            <a href="#" aria-label="TikTok">&#9834;</a>
+            <a href="https://wa.me/5511933908995" aria-label="WhatsApp">&#9742;</a>
+        </div>
+        <div class="rodape-separador"></div>
+        <div class="rodape-mensagem">
+            <span>&#9825;</span>
+            <p>Cabelo cacheado<br>também é poder!</p>
+        </div>
+    </div>
+    <p class="rodape-copy">© 2026 Curly Beauty. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

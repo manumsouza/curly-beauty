@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curly Beauty | Quem Somos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/quem-somos.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="cabecalho">
+            <a href="index.html" class="logo" aria-label="Curly Beauty - início">
+                <span class="logo-nome">Curly</span>
+                <span>BEAUTY</span>
+                <small>SUA CURVATURA, SUA BELEZA, SUA ESSÊNCIA ♡</small>
+            </a>
+        <nav class="menu" aria-label="Menu principal">
+            <a class="link" href="index.html">Início</a>
+            <a class="link" href="index.html#essencia">Essência</a>
+            <a class="link" href="produtos.html">Produtos</a>
+            <a class="link" href="contato.html">Contato</a>
+            <a class="link ativo" aria-current="page" href="quem-somos.html">Quem Somos</a>
+        </nav>
+            <div class="icones">
+                <button type="button" onclick="abrirPesquisa()" aria-label="Pesquisar">&#128270;&#xFE0E;</button>
+                <a href="login.html" aria-label="Minha conta">&#128100;&#xFE0E;</a>
+                <a href="carrinho.html" class="botao-comprar">&#9825; CARRINHO</a>
+            </div>
+        </div>
+        <div class="pesquisa" id="barraPesquisa">
+            <form action="produtos.html" method="GET">
+                <input type="search" name="busca" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos" >
+                <button type="submit">Pesquisar</button>
+            </form>
+        </div>
+    </header>
+
+ 
+<main>
+    <section class="equipe-secao">
+
+        <h2>Quem Somos</h2>
+        <p class="equipe-sub">Conheça nossa equipe</p>
+
+        <figure class="equipe">
+
+            <img src="img/equipe.jpeg" alt="Equipe Curly Beauty">
+
+            <figcaption class="equipe-nomes">
+
+                <div class="integrante">
+                    <h3>Julia</h3>
+                    <p>Gestora de Comercial</p>
+                </div>
+
+                <div class="integrante">
+                    <h3>Fernando</h3>
+                    <p>Presidência</p>
+                </div>
+
+                <div class="integrante">
+                    <h3>Luiz</h3>
+                    <p>Gestor de Marketing</p>
+                </div>
+
+                <div class="integrante">
+                    <h3>Julia</h3>
+                    <p>Gestora Financeira</p>
+                </div>
+
+            </figcaption>
+
+        </figure>
+
+    </section>
+
+    <section class="sobre">
+        <div class="sobre-bloco">
+            <h2>Nossa história</h2>
+            <p>A Curly Beauty nasceu do desejo de mostrar que cabelo cacheado, crespo e ondulado não precisa ser "domado": precisa ser cuidado. Somos uma equipe jovem que acredita que cada curvatura tem uma beleza própria e merece produtos pensados para ela.</p>
+            <p>Desenvolvemos uma linha completa de cuidados, do shampoo à finalização, com ativos como óleo de abacate, óleo de coco, manteiga de karité, D-pantenol, babosa e linhaça, para hidratar, nutrir e definir os cachos sem deixar os fios pesados.</p>
+        </div>
+
+        <div class="sobre-cards">
+            <article class="sobre-card">
+                <h3>Missão</h3>
+                <p>Valorizar a beleza natural de cada curvatura, oferecendo produtos de qualidade que cuidam dos fios e fortalecem a autoestima.</p>
+            </article>
+            <article class="sobre-card">
+                <h3>Visão</h3>
+                <p>Ser uma marca querida e reconhecida por ajudar pessoas a cuidar, valorizar e amar seus cabelos naturais.</p>
+            </article>
+            <article class="sobre-card">
+                <h3>Valores</h3>
+                <p>Qualidade, diversidade, autenticidade, inclusão, autoestima, inovação e respeito.</p>
+            </article>
+        </div>
+
+        <div class="sobre-bloco">
+            <h2>Por que escolher a Curly Beauty?</h2>
+            <ul class="sobre-lista">
+                <li><strong>Linha completa:</strong> shampoo, condicionador, máscara, creme de pentear e gelatina ativadora de cachos.</li>
+                <li><strong>Ativos que nutrem:</strong> fórmulas com ingredientes pensados para hidratação, maciez e definição.</li>
+                <li><strong>Atendimento próximo:</strong> seu pedido é finalizado direto pelo WhatsApp, com conversa de verdade.</li>
+                <li><strong>Autoestima em primeiro lugar:</strong> porque cabelo cacheado também é poder!</li>
+            </ul>
+        </div>
+
+        <div class="sobre-cta">
+            <a class="btn" href="produtos.html">Conheça nossos produtos</a>
+            <a class="btn btn-contorno" href="contato.html">Fale com a gente</a>
+        </div>
+    </section>
+
+</main>
+
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="rodape-logo">
+                <span class="logo-nome">Curly</span>
+                <span>BEAUTY</span>
+                <small>&#9825;</small>
+            </div>
+            <div class="rodape-frase">
+                <p>Sua curvatura, sua beleza,<br>sua essência.</p>
+                <span>&#9825;</span>
+            </div>
+            <div class="rodape-redes">
+                <a href="#" aria-label="Instagram">&#9678;</a>
+                <a href="#" aria-label="TikTok">&#9834;</a>
+                <a href="https://wa.me/5511933908995" aria-label="WhatsApp">&#9742;</a>
+            </div>
+            <div class="rodape-separador"></div>
+            <div class="rodape-mensagem">
+                <span>&#9825;</span>
+                <p>Cabelo cacheado<br>também é poder!</p>
+            </div>
+        </div>
+        <p class="rodape-copy">© 2026 Curly Beauty. Todos os direitos reservados.</p>
+    </footer>
+
+<script src="js/script.js"></script>
+<script src="js/carrinho.js"></script>
+</body>
+</html>

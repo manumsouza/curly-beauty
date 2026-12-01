@@ -1,0 +1,9 @@
+button.btn{cursor:pointer;font:inherit;border:0}
+.item-carrinho{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.item-carrinho img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.item-carrinho .item-nome{flex:1;font-weight:700}
+.item-carrinho .item-nome small{display:block;font-weight:400;opacity:.7}
+.item-qtd{display:flex;align-items:center;gap:8px}
+.item-qtd button,.item-remover{cursor:pointer;border:1px solid rgba(0,0,0,.2);background:transparent;border-radius:6px;width:28px;height:28px;font:inherit}
+.item-remover{border:0;width:auto;padding:0 6px;text-decoration:underline}
+.aviso-carrinho{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#8a2f20;color:#fff;padding:12px 22px;border-radius:30px;z-index:999;font-weight:700}

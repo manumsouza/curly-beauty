@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curly Beauty | Sua curvatura, sua beleza, sua essência</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Nunito+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/produtos.css">
+    <link rel="stylesheet" href="./css/carrinho.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="cabecalho">
+            <a href="index.html" class="logo" aria-label="Curly Beauty - início">
+                <span class="logo-nome">Curly</span>
+                <span>BEAUTY</span>
+                <small>SUA CURVATURA, SUA BELEZA, SUA ESSÊNCIA ♡</small>
+            </a>
+        <nav class="menu" aria-label="Menu principal">
+            <a class="link ativo" aria-current="page" href="index.html">Início</a>
+            <a class="link" href="index.html#essencia">Essência</a>
+            <a class="link" href="produtos.html">Produtos</a>
+            <a class="link" href="contato.html">Contato</a>
+            <a class="link" href="quem-somos.html">Quem Somos</a>
+        </nav>
+            <div class="icones">
+                <button type="button" onclick="abrirPesquisa()" aria-label="Pesquisar">&#128270;&#xFE0E;</button>
+                <a href="login.html" aria-label="Minha conta">&#128100;&#xFE0E;</a>
+                <a href="carrinho.html" class="botao-comprar">&#9825; CARRINHO</a>
+            </div>
+        </div>
+        <div class="pesquisa" id="barraPesquisa">
+            <form action="produtos.html" method="GET">
+                <input type="search" name="busca" placeholder="Pesquisar produtos..." aria-label="Pesquisar produtos">
+                <button type="submit">Pesquisar</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <div>
+                    <h2>Cuidado completo para seus cachos!</h2>
+                    <div class="divisor" aria-hidden="true">&#9825;</div>
+                    <p>Produtos desenvolvidos especialmente para valorizar, nutrir e realçar a beleza natural dos seus
+                        cabelos cacheados e ondulados.</p>
+                    <a class="btn" href="produtos.html">Conheça nossos produtos</a>
+                </div>
+                <div class="hero-arte" aria-hidden="true">
+                    <svg viewBox="0 0 300 300" fill="none" stroke-linecap="round">
+                        <path d="M60 20c40 30-40 60 0 90s-40 60 0 90 -40 60 0 90" stroke="#8a2f20" stroke-width="7" />
+                        <path d="M130 10c40 30-40 60 0 90s-40 60 0 90 -40 60 0 90" stroke="#a8523f" stroke-width="7" />
+                        <path d="M200 30c40 30-40 60 0 90s-40 60 0 90 -40 60 0 90" stroke="#c88a7a" stroke-width="7" />
+                        <circle cx="240" cy="230" r="34" stroke="#a8523f" stroke-width="7" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="essencia" aria-labelledby="essencia-titulo">
+            <div class="titulo-secao">
+                <h2 id="essencia-titulo">Nossa Essência</h2>
+                <p>Mais do que beleza, é autenticidade</p>
+            </div>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icone" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9" />
+                            <circle cx="12" cy="12" r="4" />
+                        </svg></div>
+                    <h3>Missão</h3>
+                    <p>Valorizar a beleza natural de cada curvatura, oferecendo produtos de qualidade que cuidam dos
+                        fios e fortalecem a autoestima.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icone" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg></div>
+                    <h3>Visão</h3>
+                    <p>Ser uma marca querida e reconhecida mundialmente por ajudar pessoas a cuidar, valorizar e amar
+                        seus cabelos naturais, transformando vidas.</p>
+                </article>
+                <article class="card">
+                    <div class="card-icone" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" />
+                        </svg></div>
+                    <h3>Valores</h3>
+                    <ul class="valores">
+                        <li>Qualidade</li>
+                        <li>Diversidade</li>
+                        <li>Autenticidade</li>
+                        <li>Inclusão</li>
+                        <li>Autoestima</li>
+                        <li>Inovação</li>
+                        <li>Respeito</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="vitrine" aria-labelledby="destaques-titulo">
+            <div class="secao">
+                <div class="titulo-secao">
+                    <h2 id="destaques-titulo">Nossos produtos</h2>
+                    <p>Alguns favoritos da linha</p>
+                </div>
+                <div class="produtos">
+                    <article class="produto" data-nome="Shampoo">
+                        <div class="foto"><img src="img/shampoo.jpg" alt="Shampoo" loading="lazy"></div>
+                        <div class="info">
+                            <h3>Shampoo</h3>
+                            <p class="descricao">Limpa suavemente os fios sem ressecar, deixando os cachos leves e
+                                hidratados.</p>
+<span class="medida">Shampoo Hidratante · 300 ml</span>
+                            <span class="preco">R$ 29,90</span>
+                            <button type="button" class="btn" data-adicionar>Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                    <article class="produto" data-nome="Máscara">
+                        <div class="foto"><img src="img/mascara.jpg" alt="Máscara" loading="lazy"></div>
+                        <div class="info">
+                            <h3>Máscara</h3>
+                            <p class="descricao">Hidrata profundamente os fios e ajuda a recuperar a maciez dos cachos.
+                            </p>
+<span class="medida">Máscara de Hidratação Intensa · 500 g</span>
+                            <span class="preco">R$ 32,90</span>
+                            <button type="button" class="btn" data-adicionar>Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                    <article class="produto" data-nome="Creme de pentear">
+                        <div class="foto"><img src="img/creme-de-pentear.jpg" alt="Creme de pentear" loading="lazy">
+                        </div>
+                        <div class="info">
+                            <h3>Creme de pentear</h3>
+                            <p class="descricao">Ajuda na definição dos cachos, deixando os fios macios e com menos
+                                frizz.</p>
+<span class="medida">Creme de pentear · 300 ml</span>
+                            <span class="preco">R$ 39,90</span>
+                            <button type="button" class="btn" data-adicionar>Adicionar ao carrinho</button>
+                        </div>
+                    </article>
+                </div>
+                <p class="link-todos"><a class="btn btn-contorno" href="produtos.html">Ver todos os produtos</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="rodape-logo">
+                <span class="logo-nome">Curly</span>
+                <span>BEAUTY</span>
+                <small>&#9825;</small>
+            </div>
+            <div class="rodape-frase">
+                <p>Sua curvatura, sua beleza,<br>sua essência.</p>
+                <span>&#9825;</span>
+            </div>
+            <div class="rodape-redes">
+                <a href="#" aria-label="Instagram">&#9678;</a>
+                <a href="#" aria-label="TikTok">&#9834;</a>
+                <a href="https://wa.me/5511933908995" aria-label="WhatsApp">&#9742;</a>
+            </div>
+            <div class="rodape-separador"></div>
+            <div class="rodape-mensagem">
+                <span>&#9825;</span>
+                <p>Cabelo cacheado<br>também é poder!</p>
+            </div>
+        </div>
+        <p class="rodape-copy">© 2026 Curly Beauty. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/carrinho.js"></script>
+</body>
+
+</html>
